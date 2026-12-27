@@ -23,9 +23,7 @@ Interactive web card that can be opened, saved, and shared. [Live demo](https://
 
 ### Stack
 
-| | |
-| :-- | :-- |
-| **Languages** | Python, JavaScript |
-| **LLM and retrieval** | LangChain, FAISS, Hugging Face embeddings, OpenAI API |
-| **Machine learning** | scikit-learn, XGBoost, LightGBM, CatBoost, TensorFlow |
-| **Data and apps** | pandas, Scrapy, Streamlit |
+**Languages:** Python, JavaScript  
+**LLM and retrieval:** LangChain, FAISS, Hugging Face embeddings, OpenAI API  
+**Machine learning:** scikit-learn, XGBoost, LightGBM, CatBoost, TensorFlow  
+**Data and apps:** pandas, Scrapy, Streamlit
