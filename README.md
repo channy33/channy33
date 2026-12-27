@@ -1,27 +1,31 @@
 ![Chanyoung Jeong](./banner.svg)
 
-Hi, I'm Chanyoung Jeong.
-I started out in data analysis, and these days I build things with LLMs and RAG.  
-I also mentor corporate AI training programs.
+**Applied AI and data science, focused on LLMs and retrieval-augmented generation (RAG).**
 
-### Projects
+My projects cover document question answering, recommendation, and predictive modeling. I also mentor professionals in corporate AI training programs. Current interests are RAG evaluation, GraphRAG, and AI agents.
 
-| Project | About | Built with |
-| :-- | :-- | :-- |
-| [Christmas Card](https://github.com/channy33/christmas-card) | A card that opens when you tap it. You can send one to a friend, too. [Open it](https://channy33.github.io/christmas-card/) | JavaScript |
-| [HR Policy Q&A](https://github.com/channy33/HR_RAG_system) | Upload company policy PDFs and ask questions. The chatbot searches them article by article to answer. | LangChain, FAISS, Streamlit |
-| [Samsung Stock Forecast](https://github.com/channy33/ML_pjt) | Daily stock price prediction with an AR(1) model and XGBoost. | Python, XGBoost |
-| [Style Transfer](https://github.com/channy33/CV_pjt) | A deep learning course project that applies a painting's style to a photo. | TensorFlow |
+### Selected work
 
-### Tools
+**[HR Policy Q&A](https://github.com/channy33/HR_RAG_system)** · LangChain, FAISS, Streamlit  
+RAG system for company HR regulations. Splits uploaded PDFs by article, indexes them with multilingual embeddings, and shows the related article and page alongside each answer.
 
-![Python](https://img.shields.io/badge/Python-EEF2FC?style=flat-square&logo=python&logoColor=1C2233)
-![JavaScript](https://img.shields.io/badge/JavaScript-EEF2FC?style=flat-square&logo=javascript&logoColor=1C2233)
-![LangChain](https://img.shields.io/badge/LangChain-EEF2FC?style=flat-square&logo=langchain&logoColor=1C2233)
-![Streamlit](https://img.shields.io/badge/Streamlit-EEF2FC?style=flat-square&logo=streamlit&logoColor=1C2233)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-EEF2FC?style=flat-square&logo=tensorflow&logoColor=1C2233)
-![Jupyter](https://img.shields.io/badge/Jupyter-EEF2FC?style=flat-square&logo=jupyter&logoColor=1C2233)
+**[Bank ETF Direction Forecast](https://github.com/channy33/ML_pjt/tree/master/BANK_pjt)** · XGBoost, LightGBM, CatBoost, statsmodels  
+Predicts the daily direction of the KODEX Bank ETF. Built a 2014 to 2024 dataset of prices, moving averages, COFIX, the policy rate, and exchange rates, then tested autoregressive and gradient boosting models. Korea University, machine learning.
 
-### Interests
+**[News Recommendation](https://github.com/sesac-2023/News_team_5)** · scikit-learn, Scrapy  
+Team project that recommends articles from reader comment activity using latent semantic analysis and cosine similarity. I worked on the Daum news crawler.
 
-RAG evaluation and optimization, GraphRAG, AI agents
+**[Neural Style Transfer](https://github.com/channy33/CV_pjt)** · TensorFlow, OpenCV  
+Transfers a painting's style onto a photo using VGG19 features and Gram matrices, with experiments in face masking and edge detection. Korea University, deep learning.
+
+**[Christmas Card](https://github.com/channy33/christmas-card)** · JavaScript  
+Interactive web card that can be opened, saved, and shared. [Live demo](https://channy33.github.io/christmas-card/)
+
+### Stack
+
+| | |
+| :-- | :-- |
+| **Languages** | Python, JavaScript |
+| **LLM and retrieval** | LangChain, FAISS, Hugging Face embeddings, OpenAI API |
+| **Machine learning** | scikit-learn, XGBoost, LightGBM, CatBoost, TensorFlow |
+| **Data and apps** | pandas, Scrapy, Streamlit |
